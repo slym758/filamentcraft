@@ -33,6 +33,12 @@ export function Footer() {
               Privacy Policy
             </Link>
             <Link
+              href="/refund"
+              className="transition-colors hover:text-foreground"
+            >
+              Refund Policy
+            </Link>
+            <Link
               href="/terms"
               className="transition-colors hover:text-foreground"
             >
